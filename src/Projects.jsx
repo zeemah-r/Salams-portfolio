@@ -31,7 +31,7 @@ export default function Projects() {
     <section className="page">
       <header className="page-header">
         <h1>Design projects</h1>
-        <span>03</span>
+        <span>02</span>
       </header>
 
       {projects.map((project) => (

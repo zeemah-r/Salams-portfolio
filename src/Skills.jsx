@@ -3,7 +3,7 @@ export default function Skills() {
     <section className="page">
       <header className="page-header">
         <h1>Skills and goals</h1>
-        <span>04</span>
+        <span>03</span>
       </header>
 
       <div className="skills">
